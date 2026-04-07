@@ -1,0 +1,13 @@
+com/inventorytracker/web/controller/ProductController.class
+com/inventorytracker/service/ProductService.class
+com/inventorytracker/persistence/entity/Product.class
+com/inventorytracker/service/dto/ProductResponse$ProductResponseBuilder.class
+com/inventorytracker/service/dto/ProductRequest$ProductRequestBuilder.class
+com/inventorytracker/service/ProductServiceImpl.class
+com/inventorytracker/service/dto/ProductRequest.class
+com/inventorytracker/service/exception/ProductNotFoundException.class
+com/inventorytracker/service/dto/ProductResponse.class
+com/inventorytracker/persistence/repository/ProductRepository.class
+com/inventorytracker/persistence/entity/Product$ProductBuilder.class
+com/inventorytracker/InventoryTrackerApplication.class
+com/inventorytracker/web/advice/GlobalExceptionHandler.class

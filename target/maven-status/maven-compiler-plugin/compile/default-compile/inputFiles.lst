@@ -1,0 +1,10 @@
+/home/akinpelu-oluwatayo/Documents/antigravity/inventoryTracker/src/main/java/com/inventorytracker/service/ProductServiceImpl.java
+/home/akinpelu-oluwatayo/Documents/antigravity/inventoryTracker/src/main/java/com/inventorytracker/persistence/entity/Product.java
+/home/akinpelu-oluwatayo/Documents/antigravity/inventoryTracker/src/main/java/com/inventorytracker/persistence/repository/ProductRepository.java
+/home/akinpelu-oluwatayo/Documents/antigravity/inventoryTracker/src/main/java/com/inventorytracker/web/controller/ProductController.java
+/home/akinpelu-oluwatayo/Documents/antigravity/inventoryTracker/src/main/java/com/inventorytracker/service/exception/ProductNotFoundException.java
+/home/akinpelu-oluwatayo/Documents/antigravity/inventoryTracker/src/main/java/com/inventorytracker/service/ProductService.java
+/home/akinpelu-oluwatayo/Documents/antigravity/inventoryTracker/src/main/java/com/inventorytracker/InventoryTrackerApplication.java
+/home/akinpelu-oluwatayo/Documents/antigravity/inventoryTracker/src/main/java/com/inventorytracker/web/advice/GlobalExceptionHandler.java
+/home/akinpelu-oluwatayo/Documents/antigravity/inventoryTracker/src/main/java/com/inventorytracker/service/dto/ProductResponse.java
+/home/akinpelu-oluwatayo/Documents/antigravity/inventoryTracker/src/main/java/com/inventorytracker/service/dto/ProductRequest.java

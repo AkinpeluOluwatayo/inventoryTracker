@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.inventorytracker.service.ProductServiceIntegrationTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 65.97 s -- in com.inventorytracker.service.ProductServiceIntegrationTest
